@@ -99,6 +99,7 @@ Hooks that notify you about Claude Code activity.
 - [aily](https://github.com/jiunbae/aily) - Discord notifications with per-tmux-session threads. Each Claude session gets its own Discord thread. 6 stars. Triggers on: `Notification`, `Stop`.
 - [Desktop notification on complete](https://github.com/anthropics/claude-code/tree/main/hooks) - Official example: send system notification when a long-running task completes. Triggers on: `Stop`.
 - [Solopreneur decision logger](https://github.com/pcatattacks/solopreneur-plugin) - Auto-logs every user decision with reasoning when Claude asks a question. Creates an observer protocol for future reference. Triggers on: `PostToolUse` (AskUserQuestion).
+- [NotchTasks](https://github.com/hungverse/notchtasks) - Shows Claude Code permission prompts in the MacBook notch (or a floating pill on screens without one) with the exact command and Allow/Deny buttons, so you can answer without finding the terminal. Can also answer from an iPhone or Android Lock Screen. Also works with Codex and Gemini CLI. Triggers on: `PermissionRequest`.
 
 ## Voice and Sound
 
