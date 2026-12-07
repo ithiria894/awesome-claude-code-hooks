@@ -84,6 +84,7 @@ Hooks that manage Claude Code session state.
 
 - [Everything Claude Code session persistence](https://github.com/affaan-m/everything-claude-code) - Save and restore session context across restarts. Auto-dumps important state on session end, reloads on next start. Triggers on: `Stop`, session start.
 - [Superpowers session-start](https://github.com/obra/superpowers) - Auto-load project context and active tasks when starting a new session. Found in `hooks/hooks.json`. Triggers on: session start.
+- [agent-lane-tools](https://github.com/whereisdw/agent-lane-tools) - Blocks the turn from ending while handed-off work is still pending and nothing is waiting for it, then tells Claude which token-free waiter to start. Never blocks twice in a row or in subagents; if the hook itself runs longer than 2 seconds, it allows the stop instead of hanging. Triggers on: `Stop`.
 
 ## File Organization
 
