@@ -76,6 +76,7 @@ Hooks that manage what Claude knows across sessions and compactions.
 Hooks that optimize model selection and track spending.
 
 - [claude-model-router-hook](https://github.com/tzachbon/claude-model-router-hook) - Auto-switches model tier based on task complexity (e.g., Haiku for simple reads, Opus for complex reasoning). 25 stars. Triggers on: `PreToolUse`.
+- [Subagent model guard](https://github.com/talcaldeg/claude-code-cost-hooks) - Checks delegated tasks for an explicit model and can block the call or apply a configured default. Triggers on: `PreToolUse`.
 - [Cost tracker hook](https://github.com/karanb192/claude-code-hooks) - Tracks token usage and estimated cost per session. Part of a 10-hook collection. Triggers on: `PostToolUse`.
 
 ## Session Management
