@@ -61,6 +61,7 @@ Hooks that enforce code quality standards automatically.
 
 - [Auto-lint on save](https://github.com/affaan-m/everything-claude-code) - Run linter after every file write. Reject changes that introduce lint errors. Found in `hooks/hooks.json`. Triggers on: `PostToolUse` (Write/Edit).
 - [Claude Organize](https://github.com/ramakay/claude-organizer) - AI-powered file organization hook that automatically sorts temporary scripts from permanent docs. Understands content, not just patterns. 61 stars. Triggers on: `PostToolUse` (Write/Edit).
+- [tollbar](https://github.com/ernestojost/tollbar) - Reviews the session's changes when Claude finishes, commits included: rules for leaked keys, committed .env files and packages that don't exist, plus an optional AI pass with your own Claude Code. Blocking problems go back to Claude to fix. Triggers on: `Stop`, `SessionStart`.
 
 ## Context and Memory
 
