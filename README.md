@@ -99,6 +99,7 @@ Hooks that notify you about Claude Code activity.
 - [aily](https://github.com/jiunbae/aily) - Discord notifications with per-tmux-session threads. Each Claude session gets its own Discord thread. 6 stars. Triggers on: `Notification`, `Stop`.
 - [Desktop notification on complete](https://github.com/anthropics/claude-code/tree/main/hooks) - Official example: send system notification when a long-running task completes. Triggers on: `Stop`.
 - [Solopreneur decision logger](https://github.com/pcatattacks/solopreneur-plugin) - Auto-logs every user decision with reasoning when Claude asks a question. Creates an observer protocol for future reference. Triggers on: `PostToolUse` (AskUserQuestion).
+- [Dering](https://github.com/resandy008-ship-it/dering) - Stop and UserPromptSubmit hooks that ring your Android phone full screen when a session has waited 2.5 minutes for you and the wait would cost something; you answer by voice and the answer goes into that session's next prompt. Self-hosted.
 
 ## Voice and Sound
 
