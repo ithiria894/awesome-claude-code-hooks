@@ -84,6 +84,7 @@ Hooks that manage Claude Code session state.
 
 - [Everything Claude Code session persistence](https://github.com/affaan-m/everything-claude-code) - Save and restore session context across restarts. Auto-dumps important state on session end, reloads on next start. Triggers on: `Stop`, session start.
 - [Superpowers session-start](https://github.com/obra/superpowers) - Auto-load project context and active tasks when starting a new session. Found in `hooks/hooks.json`. Triggers on: session start.
+- [keep-going](https://github.com/autopilotkithq/keep-going) - Sends everyday "Shall I...?" permission questions back to Claude once; risky questions and the second stop always reach you (Windows, PowerShell). Triggers on: `Stop`.
 
 ## File Organization
 
