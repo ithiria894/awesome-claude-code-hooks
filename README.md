@@ -99,6 +99,7 @@ Hooks that notify you about Claude Code activity.
 - [aily](https://github.com/jiunbae/aily) - Discord notifications with per-tmux-session threads. Each Claude session gets its own Discord thread. 6 stars. Triggers on: `Notification`, `Stop`.
 - [Desktop notification on complete](https://github.com/anthropics/claude-code/tree/main/hooks) - Official example: send system notification when a long-running task completes. Triggers on: `Stop`.
 - [Solopreneur decision logger](https://github.com/pcatattacks/solopreneur-plugin) - Auto-logs every user decision with reasoning when Claude asks a question. Creates an observer protocol for future reference. Triggers on: `PostToolUse` (AskUserQuestion).
+- [Watercooler](https://github.com/robinsjovoll/watercooler-agents) - Shows each session as a small robot in your team's virtual office: it types while Claude Code works, walks over to you with its hand up when Claude Code waits for an answer, and hops when it is done. Sends one word, never code or prompts. Triggers on: `UserPromptSubmit`, `Notification`, `PostToolUse`, `Stop`, `SessionEnd`.
 
 ## Voice and Sound
 
