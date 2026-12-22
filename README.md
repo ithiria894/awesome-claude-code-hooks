@@ -154,6 +154,7 @@ Guides and tutorials for writing hooks.
 - [12 Automation Configs (heyuan110)](https://www.heyuan110.com/posts/ai/2026-02-28-claude-code-hooks-guide/) - 12 copy-paste-ready hook configs covering all 15 lifecycle events. Includes Prettier auto-format, file protection, command blocking, and team-sharing patterns.
 - [Serenities AI hooks guide](https://serenitiesai.com/articles/claude-code-hooks-guide-2026) - Covers all 18 hook events including newer ones (ConfigChange, WorktreeCreate, WorktreeRemove). Introduces HTTP hook type for remote webhook integration.
 - [Agent Rules Builder — 10 hook scripts](https://agentrulegen.com/guides/claude-code-hooks-setup) - 10 production-ready hook scripts with full shell code, JSON config, and testing instructions. Covers auto-format, destructive command blocking, file protection, git context loading, and post-compact recovery.
+- [Claude Code Hooks: Deterministic Rules for a Non-Deterministic Agent](https://alexi.sh/ai/claude-code-hooks) - Explains which hook events suit which jobs, the settings.json shape, three hooks worth keeping, and what hooks cannot fix. Covers `PreToolUse`, `PostToolUse` and `Stop`.
 
 ---
 
