@@ -59,6 +59,7 @@ Hooks that track and visualize Claude Code activity in real-time.
 
 Hooks that enforce code quality standards automatically.
 
+- [Malveon](https://github.com/LadsonDavid/Malveon) - Checks changed files for broken relative imports and disabled tests and reports the affected file. Triggers on: `Stop`.
 - [Auto-lint on save](https://github.com/affaan-m/everything-claude-code) - Run linter after every file write. Reject changes that introduce lint errors. Found in `hooks/hooks.json`. Triggers on: `PostToolUse` (Write/Edit).
 - [Claude Organize](https://github.com/ramakay/claude-organizer) - AI-powered file organization hook that automatically sorts temporary scripts from permanent docs. Understands content, not just patterns. 61 stars. Triggers on: `PostToolUse` (Write/Edit).
 
